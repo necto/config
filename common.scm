@@ -425,5 +425,7 @@
              ("SSL_CERT_FILE" . ,ssl-cert-file)
              ;; Useful for custom defaults of gradle properties, such as cmakePreset
              ;; Properties in $GRADLE_USER_HOME/gradle.properties override those in project gradle.properties
-             ("GRADLE_USER_HOME" . ,(string-append %home "/.config/gradle")))))
+             ("GRADLE_USER_HOME" . ,(string-append %home "/.config/gradle"))
+             ;; Opt out of the .NET CLI telemetry
+             ("DOTNET_CLI_TELEMETRY_OPTOUT" . "1"))))
      extra-services))))
